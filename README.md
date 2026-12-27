@@ -1,8 +1,8 @@
 # Kestrel Perp Drift
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/predicted-perps-week-01?ref=e2sxs7f4)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/ruri08219/kestrel-perp-drift/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/ruri08219/kestrel-perp-drift/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 Entry for the make.fun bounty
 [predicted-perps-week-01](https://make.fun/c/predicted-perps-week-01?ref=e2sxs7f4):
